@@ -1,0 +1,65 @@
+:root {
+  --color-expense: #fb5655;
+  --color-income: #48ab93;
+}
+
+.color-swapped {
+  --color-expense: #48ab93;
+  --color-income: #fb5655;
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC',
+    'Microsoft YaHei', sans-serif;
+  background: #f0f1f3;
+}
+
+button {
+  border: none;
+  outline: none;
+}
+
+button:focus,
+button:focus-visible {
+  outline: none;
+}
+
+.text-expense {
+  color: var(--color-expense) !important;
+}
+
+.text-income {
+  color: var(--color-income) !important;
+}
+
+.ant-list-item {
+  padding: 8px 0 !important;
+}
+
+.ant-modal .ant-modal-content {
+  box-shadow: none !important;
+}
+
+.ant-popover .ant-popover-inner {
+  box-shadow: 0 2px 8px rgb(0 0 0 / 8%) !important;
+}
